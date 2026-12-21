@@ -3,7 +3,7 @@
 **Cure "Ideal-World Blindness" in AI Coding & General Agents.**
 
 [![Agent Skills Spec](https://img.shields.io/badge/Agent_Skills-v1.0_Compliant-2575fc)](https://agentskills.io/home)
-[![License: MIT](https://img.shields.io/badge/License-MIT-228a49)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-228a49)](LICENSE)
 [![Author](https://img.shields.io/badge/Author-Amin_Anwar_Ahmed-192967)](https://github.com/aminanwer11115212-afk)
 
 > Standard AI models assume 100% fiber internet uptime, unlimited cloud VRAM, 0% currency depreciation between invoicing and settlement, and unrestricted global payment gateways. **`reality-anchor`** forces any AI agent (Claude Code, Cursor, Gemini CLI, Codex, OpenClaw) to strip out silent "Silicon Valley defaults", quantify operational fragility, and engineer plans, architectures, and contracts that survive real-world friction.
@@ -64,7 +64,8 @@ reality-anchor/ (repository root)
 ├── scripts/
 │   ├── stress_calc.py                # 4-mode CLI: fx, vram, sync-queue, and scorecard (0-100)
 │   └── validate_skill.py             # Self-contained linter verifying 0 spec/security defects
-├── LICENSE                           # MIT License
+├── LICENSE                           # Apache License 2.0
+├── NOTICE                            # Copyright notice
 └── README.md                         # Documentation & CLI guide
 ```
 
@@ -92,3 +93,7 @@ python3 scripts/validate_skill.py
 ## Author
 
 Created by **Amin Anwar Ahmed Mohamed** ([@aminanwer11115212-afk](https://github.com/aminanwer11115212-afk)) - Software Engineer & System Architect specializing in Offline-First architectures (`React`, `Electron`, [PowerSync](https://github.com/powersync-ja/agent-skills), `Supabase`).
+
+## License
+
+Licensed under the [Apache License, Version 2.0](LICENSE). Copyright 2026 Amin Anwar Ahmed Mohamed. See [NOTICE](NOTICE).

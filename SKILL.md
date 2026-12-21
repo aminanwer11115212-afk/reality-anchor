@@ -1,5 +1,6 @@
 ---
 name: reality-anchor
+license: Apache-2.0
 description: Stress-test any AI plan, software architecture, financial calculation, or workflow against real-world friction and non-ideal environments. Use whenever the user asks for a realistic plan, production-ready system design, pricing or contract evaluation, hardware-constrained AI setup, or business strategy, or when standard AI advice assumes ideal connectivity, unlimited compute, stable currency, or frictionless payment rails.
 ---
 # reality-anchor
