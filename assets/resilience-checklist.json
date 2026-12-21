@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0.0",
+  "skill_name": "reality-anchor",
+  "minimum_passing_score": 80.0,
+  "axes_weights": {
+    "connectivity_and_sync": 0.30,
+    "hardware_and_compute": 0.25,
+    "economic_and_fx": 0.25,
+    "day2_os_resilience": 0.20
+  },
+  "kill_switch_defaults": {
+    "network_ping_ms_max": 2500,
+    "packet_loss_pct_max": 5.0,
+    "offline_queue_wal_mb_max": 512.0,
+    "gpu_vram_utilization_pct_max": 85.0,
+    "system_ram_utilization_pct_max": 80.0,
+    "fx_corridor_drift_pct_max": 5.0,
+    "invoice_settlement_window_days_max": 20,
+    "p2p_conversion_buffer_pct": 2.5
+  },
+  "mandatory_verification_gates": [
+    {
+      "id": "GATE-01-OFFLINE-WRITE",
+      "axis": "connectivity_and_sync",
+      "test": "Disable network interface, write 5 transactions, kill process via OS task manager, relaunch, and verify 0 data loss in local SQLite WAL queue."
+    },
+    {
+      "id": "GATE-02-VRAM-CEILING",
+      "axis": "hardware_and_compute",
+      "test": "Run stress_calc.py vram and verify peak VRAM stays at or below 85% of physical GPU memory (<= 6.8 GB on 8GB GPU)."
+    },
+    {
+      "id": "GATE-03-FX-PARITY",
+      "axis": "economic_and_fx",
+      "test": "Run stress_calc.py fx across all deferred payment tranches and embed the +/- 5% FX corridor clause in the contract."
+    },
+    {
+      "id": "GATE-04-ATOMIC-BACKUP",
+      "axis": "day2_os_resilience",
+      "test": "Verify config/state writes use atomic temp-file + fsync + replace, and automated backups target a non-OS partition (D:\\ or external USB)."
+    }
+  ]
+}
